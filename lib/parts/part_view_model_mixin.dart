@@ -1,5 +1,5 @@
 import 'package:bloc/bloc.dart';
-import 'package:bug_bounty/parts/part_state_mixin.dart';
+import 'package:sharable_bloc_logic/parts/part_state_mixin.dart';
 
 // 2. The Mixin (The "Micro Bloc")
 // S = The specific State class (e.g., HomeState)

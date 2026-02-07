@@ -1,5 +1,5 @@
-name: bug_bounty
-description: A sample command-line application.
+name: sharable_bloc_logic
+description: A sample to show to implement re-usable mini bloc in your dart/flutter app.
 version: 1.0.0
 # repository: https://github.com/my_org/my_repo
 

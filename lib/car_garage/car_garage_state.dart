@@ -1,4 +1,4 @@
-import 'package:bug_bounty/parts/part_state_mixin.dart';
+import 'package:sharable_bloc_logic/parts/part_state_mixin.dart';
 
 class CarGarageState implements HasPartsState<CarGarageState> {
   int maxCarCapacity;

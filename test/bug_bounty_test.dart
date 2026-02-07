@@ -1,4 +1,4 @@
-import 'package:bug_bounty/bug_bounty.dart';
+import 'package:sharable_bloc_logic/bug_bounty.dart';
 import 'package:test/test.dart';
 
 void main() {
